@@ -1,0 +1,20 @@
+# Contributing
+
+Thanks for wanting to help. Bug reports, ideas and pull requests are all welcome.
+
+## Reporting a bug
+
+Open an issue in the project's repo and fill in the form: what you did, what you expected, what happened, the version and your system. Leave out anything private.
+
+## Making a change
+
+1. Fork the repo and branch off the default branch.
+2. Keep to the existing code style. Look at the surrounding code first so it fits in.
+3. Test your change on the systems it touches.
+4. Open a pull request that says what changed and how you tested it.
+
+For bigger changes or new features, open an issue first so the idea can be discussed before you spend time on it.
+
+## Security
+
+Report security problems privately, see the [security policy](https://github.com/Smiiiles/.github/blob/HEAD/SECURITY.md).

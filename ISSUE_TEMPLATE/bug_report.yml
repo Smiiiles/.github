@@ -1,0 +1,29 @@
+name: Bug report
+description: Something doesn't work as described
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release tag or commit, for example v1.2.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: OS and architecture, plus browser if it matters. For example Fedora 43 x86_64
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Error output or log lines. Remove anything private first.
+      render: text
