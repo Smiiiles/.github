@@ -15,6 +15,12 @@ Open an issue in the project's repo and fill in the form: what you did, what you
 
 For bigger changes or new features, open an issue first so the idea can be discussed before you spend time on it.
 
+## License
+
+By contributing, you agree that your contributions are licensed under the license of the repo you contribute to.
+
+If you contribute code or text you didn't write, say where it's from and make sure its license allows it.
+
 ## Security
 
 Report security problems privately, see the [security policy](https://github.com/Smiiiles/.github/blob/HEAD/SECURITY.md).
