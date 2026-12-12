@@ -4,6 +4,17 @@
 
 Only the latest release of each project gets fixes.
 
+## Scope
+
+This covers the code, scripts, packages and installers in each repository. Report vulnerabilities in upstream tools, libraries or container images to those projects instead, unless the issue comes from how a repository here wraps or installs them.
+
+## Verifying releases
+
+Standalone binaries are not code-signed. Release assets include GitHub build provenance attestations, and most releases also include a `SHA256SUMS` file.
+
+- **Attestation:** `gh attestation verify <file> --owner Smiiiles`
+- **Checksum:** compare the file's SHA-256 hash against `SHA256SUMS` on the release page
+
 ## Reporting a vulnerability
 
 Please don't open a public issue. Use one of these instead:
